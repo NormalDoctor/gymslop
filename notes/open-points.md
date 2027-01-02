@@ -15,6 +15,12 @@
 - The scanner for nutrition tables was adjusted with the same 65 photos it is measured with. Packs it had never seen came to 37 of 44 right at the first look
   and 40 of 44 after three. The photos belong to other people, so they aren't in this repository.
 
+**Wanted for a later version, not started**
+
+- Android app: a setting for whether zooming is allowed, anywhere in the app. Off by default. The owner often zooms by accident (2 January 2027). Find out
+  first what it is on his phone: two fingers, a double tap, or the phone's own magnifier. Nothing in the app is about zooming so far: `Main.java` leaves
+  the WebView's settings for it alone, and the viewport in `app/index.html` doesn't forbid it. Larger text from the phone's settings has to keep working.
+
 **Parked**
 
 - The plates that move, in `later/thematic-plates`.
