@@ -17,9 +17,11 @@
 
 **Wanted for a later version, not started**
 
-- Android app: a setting for whether zooming is allowed, anywhere in the app. Off by default. The owner often zooms by accident (2 January 2027). Find out
-  first what it is on his phone: two fingers, a double tap, or the phone's own magnifier. Nothing in the app is about zooming so far: `Main.java` leaves
-  the WebView's settings for it alone, and the viewport in `app/index.html` doesn't forbid it. Larger text from the phone's settings has to keep working.
+- Android app: a setting for whether zooming is allowed, anywhere in the app. Off by default. The owner often zooms by accident: it happens whenever he
+  spreads two fingers, almost anywhere in the app (2 January 2027). The shell sets nothing for zooming so far (`open()` in `Main.java`), and Android's
+  documentation says that a WebView then doesn't zoom with two fingers. His does, so try it on a simulated phone first. Places to switch it off:
+  `setSupportZoom` and `setBuiltInZoomControls` in the shell, the viewport in `app/index.html`, and `touch-action` in `app.css`. Larger text from the
+  phone's settings has to keep working.
 
 **Parked**
 
